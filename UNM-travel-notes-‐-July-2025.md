@@ -11,4 +11,4 @@
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/LWA-SV-entrance-panel.jpeg?raw=true" alt="Description of the image">
 </p>
-<p align="center"><em>Your image caption goes here.</em></p>
+<p align="center"><em>Figure: Entrance panel divided in 2.</em></p>
