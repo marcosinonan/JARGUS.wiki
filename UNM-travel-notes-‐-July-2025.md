@@ -19,3 +19,9 @@
 * A redundant ventilation system is in place, including a backup air conditioning pump (Nor for the external temperature but for the temperature of boards when they are working. 
 * A layer of wood is over the top of the shelter acts as an extra insulator 
 * Greg Taylor believes that the current air conditioning setup in the JARGUS shelter is insufficient and recommends installing two additional units.
+
+## Analog Receiver (ARX)
+
+## Digital Processor
+
+
