@@ -10,6 +10,6 @@
 
 
 <figure>
-  <img src="[path/to/your/image.jpg](https://github.com/marcosinonan/JARGUS/blob/main/pictures/LWA-SV-entrance-panel.jpeg)" alt="Description of the image">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/LWA-SV-entrance-panel.jpeg" alt="Description of the image">
   <figcaption>Your image caption goes here.</figcaption>
 </figure>
