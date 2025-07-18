@@ -11,5 +11,5 @@
 
 <figure>
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/LWA-SV-entrance-panel.jpeg" alt="Description of the image">
-  <figcaption>Your image caption goes here.</figcaption>
+  <figcaption style="text-align: center; font-style: italic;">Entrance panel divided in 2 </figcaption>
 </figure>
