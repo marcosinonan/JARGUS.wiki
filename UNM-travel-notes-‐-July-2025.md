@@ -21,7 +21,7 @@
 * Greg Taylor believes that the current air conditioning setup in the JARGUS shelter is insufficient and recommends installing two additional units.
 
 ## Analog Receiver (ARX)
-* Greg Taylor recommends using specialized racks that provide at least 40 dB of isolation between ARX boards to reduce crosstalk and electromagnetic interference.
+* Greg Taylor recommends using specialized racks that provide 40 dB of isolation to protect ARX boards.
 
 ## Digital Processor
 * Beamforming is performed over a 20 MHz (radioastronomy) bandwidth, while the radar/radio is at 1 MHz.
