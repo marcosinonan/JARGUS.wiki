@@ -25,7 +25,7 @@
 * Greg Taylor recommends using specialized racks that provide 40 dB of isolation to protect ARX boards.
 
 ## Digital Processor
-* Beamforming is performed over a 20 MHz (radioastronomy) bandwidth, while the radar/radio is at 1 MHz.
+* Beamforming is performed over a 20 MHz bandwidth (radioastronomy), while the radar/radio is at 1 MHz.
 * According Jayce Dowell, beam switching time between positions is approximately 20 ms (GPU servers).
 
 
