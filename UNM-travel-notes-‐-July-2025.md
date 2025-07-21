@@ -21,7 +21,11 @@
 * Greg Taylor believes that the current air conditioning setup in the JARGUS shelter is insufficient and recommends installing two additional units.
 
 ## Analog Receiver (ARX)
+* Greg Taylor recommends using specialized racks that provide at least 40 dB of isolation between ARX boards to reduce crosstalk and electromagnetic interference.
 
 ## Digital Processor
+* Beamforming is performed over a 20 MHz (radioastronomy) bandwidth, while the radar/radio is at 1 MHz.
+* According Jayce Dowell, beam switching time between positions is approximately 10 ms (GPU servers)
+* For radio-astronomy The system requires 6 servers, each equipped with 2 GPUs, for real-time processing
 
 
