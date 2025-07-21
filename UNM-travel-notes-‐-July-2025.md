@@ -19,13 +19,14 @@
 * A redundant ventilation system is in place, including a backup air conditioning pump (Nor for the external temperature but for the temperature of boards when they are working. 
 * A layer of wood is over the top of the shelter acts as an extra insulator 
 * Greg Taylor believes that the current air conditioning setup in the JARGUS shelter is insufficient and recommends installing two additional units.
+* An outrigger antenna is placed at a 300 m baseline for calibration, providing a known reference point for phase alignment (RG8 cable for reduce loss)
 
 ## Analog Receiver (ARX)
 * Greg Taylor recommends using specialized racks that provide 40 dB of isolation to protect ARX boards.
 
 ## Digital Processor
 * Beamforming is performed over a 20 MHz (radioastronomy) bandwidth, while the radar/radio is at 1 MHz.
-* According Jayce Dowell, beam switching time between positions is approximately 10 ms (GPU servers).
+* According Jayce Dowell, beam switching time between positions is approximately 20 ms (GPU servers).
 
 
 ## Data Recording
