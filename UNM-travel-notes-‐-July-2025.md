@@ -11,10 +11,18 @@
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/LWA-SV-entrance-panel.jpeg?raw=true" alt="Description of the image">
 </p>
-<p align="center"><em>Figure: Entrance panel divided in 2.</em></p>
+<p align="center"><em>Figure: Entrance panel divided in 2 at LWA-SV.</em></p>
 
 * Ensure that all small gaps around the door are covered using an RF door finger stock to maintain proper shielding 
 * A honeycomb grid is installed at the bottom of ARX and DRX racks. Cool air enters from the bottom of the rack that helps cooler air reach the boards more effectively. 
+
+<p align="center">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Rf%20Door%20Finger.jpeg?raw=true" alt="Description of the image">
+</p>
+<p align="center"><em>Figure: RF door finger at LWA-SV in 2.</em></p>
+
+
+
 * A redundant ventilation system is in place, including a backup air conditioning pump (Nor for the external temperature but for the temperature of boards when they are working. 
 * A layer of wood is over the top of the shelter acts as an extra insulator 
 * Greg Taylor believes that the current air conditioning setup in the JARGUS shelter is insufficient and recommends installing two additional units.
