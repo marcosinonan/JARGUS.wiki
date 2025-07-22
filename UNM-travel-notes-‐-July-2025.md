@@ -9,7 +9,7 @@
 * In areas prone to lightning strikes, it is recommended to divide the shelter panel into multiple isolated sections. This helps prevent damage across the entire antenna array. In the event of a lightning strike, reflected powerful signals travel through a shared ground path and potentially destroy all connected antennas and FEEs. By isolating ground panel into smaller groups, only the affected group is damaged, reducing the impact.
 
 <p align="center">
-  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/LWA-SV-entrance-panel.jpeg?raw=true" alt="Description of the image">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/LWA-SV-entrance-panel.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
 <p align="center"><em>Figure: Entrance panel divided in 2 at LWA-SV.</em></p>
 
@@ -26,7 +26,7 @@
 * A redundant ventilation system is in place, including a backup air conditioning pump (Nor for the external temperature but for the temperature of boards when they are working. 
 
 <p align="center">
-  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/two%20pumps.jpeg?raw=true" alt="Description of the image">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/two%20pumps.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
 <p align="center"><em>Figure: Redundant ventilation at LWA-SV.</em></p>
 
@@ -34,7 +34,7 @@
 
 * A layer of wood is over the top of the shelter acts as an extra insulator 
 <p align="center">
-  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/insulator.jpeg?raw=true" alt="Description of the image">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/insulator.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
 <p align="center"><em>Figure: Insulator over the roof of the shelter at LWA-SV.</em></p>
 
@@ -46,7 +46,7 @@
 * Greg Taylor recommends using specialized racks that provide 40 dB of isolation to protect ARX boards.
 * RG316 cables connect the panel to the ARX entrance, all same length. 
 <p align="center">
-  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/ARX-DRX-cable.jpeg?raw=true" alt="Description of the image">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/ARX-DRX-cable.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
 <p align="center"><em>Figure: Insulator over the roof of the shelter at LWA-SV.</em></p>
 
