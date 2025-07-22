@@ -58,7 +58,7 @@ This document summarizes the visit to UNM on July 10–11 2025. Participants: Ma
 <p align="center"><em>Figure: Cable between ARX output and DRX input panels at LWA-SV.</em></p>
 
 
-* Power Supplies models:  IVS1-5N0-3N0-60-A and IVS1-5I0-2I0-60-A
+* Model of power Supplies for ARX:  IVS1-5N0-3N0-60-A and IVS1-5I0-2I0-60-A
 
 
 ## Digital Processor
