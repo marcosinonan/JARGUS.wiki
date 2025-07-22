@@ -50,7 +50,7 @@ This document summarizes the visit to UNM on July 10–11, with Marcos Inoñan (
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/ARX-DRX-cable.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
-<p align="center"><em>Figure: Insulator over the roof of the shelter at LWA-SV.</em></p>
+<p align="center"><em>Figure: Cable between ARX output and DRX input panels at LWA-SV.</em></p>
 
 
 * Power Supplies models:  IVS1-5N0-3N0-60-A and IVS1-5I0-2I0-60-A
@@ -69,3 +69,23 @@ This document summarizes the visit to UNM on July 10–11, with Marcos Inoñan (
 
 ## Additional Notes
 * The development of the radio astronomy system (ZCU102) is still in progress; several tests remain pending. Once completed, the firmware and GPU server implementations will be made available.
+* Some structures are build to hold the ARX and ZCU + Digitizer boards on the Rack. 
+
+
+<p align="center">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Structures-1.jpeg?raw=true" alt="Description of the image" width="400">
+</p>
+<p align="center"><em>Figure: Cable between ARX output and DRX input panels at LWA-SV.</em></p>
+
+<p align="center">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Structures-2.jpeg?raw=true" alt="Description of the image" width="400">
+</p>
+<p align="center"><em>Figure: Cable between ARX output and DRX input panels at LWA-SV.</em></p>
+
+<p align="center">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Structures-3.jpeg?raw=true" alt="Description of the image" width="400">
+</p>
+<p align="center"><em>Figure: Cable between ARX output and DRX input panels at LWA-SV.</em></p>
+
+
+
