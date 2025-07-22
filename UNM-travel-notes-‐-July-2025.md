@@ -46,7 +46,7 @@
 * Greg Taylor recommends using specialized racks that provide 40 dB of isolation to protect ARX boards.
 * RG316 cables connect the panel to the ARX entrance, all same length. 
 <p align="center">
-  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/two%20pumps.jpeg?raw=true" alt="Description of the image">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/ARX-DRX-cable.jpeg?raw=true" alt="Description of the image">
 </p>
 <p align="center"><em>Figure: Insulator over the roof of the shelter at LWA-SV.</em></p>
 
