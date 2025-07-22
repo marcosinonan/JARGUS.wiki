@@ -74,23 +74,23 @@ This document summarizes the visit to UNM on July 10–11, with Marcos Inoñan (
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Structures-2.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
-<p align="center"><em>Figure: Cable between ARX output and DRX input panels at LWA-SV.</em></p>
+<p align="center"><em>Figure: Aluminium structure to hold ARX/ZCU + 2 digitizer boards.</em></p>
 
 
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Structures-4.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
-<p align="center"><em>Figure: Cable between ARX output and DRX input panels at LWA-SV.</em></p>
+<p align="center"><em>Figure: ARX boards over aluminium structure .</em></p>
 
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Structures-3.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
-<p align="center"><em>Figure: Cable between ARX output and DRX input panels at LWA-SV.</em></p>
+<p align="center"><em>Figure: Metalic sheet to hold ZCU + 2 digitizer boards.</em></p>
 
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Structures-1.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
-<p align="center"><em>Figure: Cable between ARX output and DRX input panels at LWA-SV.</em></p>
+<p align="center"><em>Figure: ZCU + 2 digitizer boards over aluminium structure.</em></p>
 
 
 
