@@ -57,8 +57,8 @@
 ## Digital Processor
 * Power supply Mean Well RCP-3K1UI-12 (RCP-1UI chassis, plus three RCP-1000-12 modules.)
 * Beamforming is performed over a 20 MHz bandwidth (radioastronomy), while the radar/radio is at 1 MHz.
-* According Jayce Dowell, beam switching time between positions is approximately 20 ms (GPU servers).
-
+* According to Jayce Dowell, beam switching time between positions is approximately 20 ms (GPU servers).
+* Some 
 
 
 ## Data Recording
@@ -66,4 +66,7 @@
 
 https://www.mitaccomputing.com/Barebones_TN83B8251_B8251T83E8HR-2T-N-EDA_EN~description
 
-* Two switches are required, 1 between ZCU and Servers (optical fiber SFP+) and other between MCS and ZCU boards (RJ-45)
+#* Two switches are required, 1 between ZCU and Servers (optical fiber SFP+) and other between MCS and ZCU boards (RJ-45)
+
+## Additional Notes
+* The development of the radio astronomy system (ZCU102) is still in progress; several tests remain pending. Once completed, the firmware and GPU server implementations will be made available.
