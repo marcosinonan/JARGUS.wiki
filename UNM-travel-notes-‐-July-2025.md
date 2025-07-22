@@ -17,7 +17,7 @@
 * A honeycomb grid is installed at the bottom of ARX and DRX racks. Cool air enters from the bottom of the rack that helps cooler air reach the boards more effectively. 
 
 <p align="center">
-  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Rf%20Door%20Finger.jpeg?raw=true" alt="Description of the image">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Rf%20Door%20Finger.jpeg?raw=true" width="400">
 </p>
 <p align="center"><em>Figure: RF door finger at LWA-SV.</em></p>
 
