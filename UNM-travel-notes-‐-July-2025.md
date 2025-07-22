@@ -19,18 +19,38 @@
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Rf%20Door%20Finger.jpeg?raw=true" alt="Description of the image">
 </p>
-<p align="center"><em>Figure: RF door finger at LWA-SV in 2.</em></p>
+<p align="center"><em>Figure: RF door finger at LWA-SV.</em></p>
 
 
 
 * A redundant ventilation system is in place, including a backup air conditioning pump (Nor for the external temperature but for the temperature of boards when they are working. 
+
+<p align="center">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/two%20pumps.jpeg?raw=true" alt="Description of the image">
+</p>
+<p align="center"><em>Figure: Redundant ventilation at LWA-SV.</em></p>
+
+
+
 * A layer of wood is over the top of the shelter acts as an extra insulator 
+<p align="center">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/insulator.jpeg?raw=true" alt="Description of the image">
+</p>
+<p align="center"><em>Figure: Insulator over the roof of the shelter at LWA-SV.</em></p>
+
+
 * Greg Taylor believes that the current air conditioning setup in the JARGUS shelter is insufficient and recommends installing two additional units.
 * An outrigger antenna is placed at a 300 m baseline for calibration, providing a known reference point for phase alignment (RG8 cable for reduce loss)
 
 ## Analog Receiver (ARX)
 * Greg Taylor recommends using specialized racks that provide 40 dB of isolation to protect ARX boards.
 * RG316 cables connect the panel to the ARX entrance, all same length. 
+<p align="center">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/two%20pumps.jpeg?raw=true" alt="Description of the image">
+</p>
+<p align="center"><em>Figure: Insulator over the roof of the shelter at LWA-SV.</em></p>
+
+
 * Power Supplies models:  IVS1-5N0-3N0-60-A and IVS1-5I0-2I0-60-A
 
 
