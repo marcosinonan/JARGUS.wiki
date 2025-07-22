@@ -23,10 +23,13 @@
 ## Analog Receiver (ARX)
 * Greg Taylor recommends using specialized racks that provide 40 dB of isolation to protect ARX boards.
 * RG316 cables connect the panel to the ARX entrance, all same length. 
+* Power Supplies models:  IVS1-5N0-3N0-60-A and IVS1-5I0-2I0-60-A
+
 
 ## Digital Processor
 * Beamforming is performed over a 20 MHz bandwidth (radioastronomy), while the radar/radio is at 1 MHz.
 * According Jayce Dowell, beam switching time between positions is approximately 20 ms (GPU servers).
+
 
 
 ## Data Recording
