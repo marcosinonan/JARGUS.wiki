@@ -64,7 +64,7 @@ This document summarizes the visit to UNM on July 10–11 2025. Participants: Ma
 ## Digital Processor
 * Power supply Mean Well RCP-3K1UI-12 (RCP-1UI chassis, plus three RCP-1000-12 modules.)
 * Beamforming is performed over a 20 MHz bandwidth for radioastronomy.
-* UNM has 3 modes of acquisition:
+* LWA radioastronomy has 3 modes of acquisition:
   - Transient Buffer Wideband (TBW): Captures the full bandwidth.
   - Transient Buffer Narrowband (TBN): Provides a 100 kHz bandwidth; this mode is planned to be removed in future versions.
   - Correlation mode (form baselines and autocorrelation products with full linear polarization) 
