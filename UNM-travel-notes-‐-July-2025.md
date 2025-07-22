@@ -62,11 +62,9 @@
 
 
 ## Data Recording
-* For radio-astronomy The system requires 7 servers, each equipped with 2 GPUs, for real-time processing:
+* For radio-astronomy The system requires 7 servers, each equipped with 2 GPUs, for real-time processing: https://www.mitaccomputing.com/Barebones_TN83B8251_B8251T83E8HR-2T-N-EDA_EN~description
 
-https://www.mitaccomputing.com/Barebones_TN83B8251_B8251T83E8HR-2T-N-EDA_EN~description
-
-#* Two switches are required, 1 between ZCU and Servers (optical fiber SFP+) and other between MCS and ZCU boards (RJ-45)
+%* Two switches are required, 1 between ZCU and Servers (optical fiber SFP+) and other between MCS and ZCU boards (RJ-45)
 
 ## Additional Notes
 * The development of the radio astronomy system (ZCU102) is still in progress; several tests remain pending. Once completed, the firmware and GPU server implementations will be made available.
