@@ -15,13 +15,18 @@ This document summarizes the visit to UNM on July 10–11 2025. Participants: Ma
 </p>
 <p align="center"><em>Figure: Entrance panel divided in 2 at LWA-SV.</em></p>
 
-* Ensure that all small gaps around the door are covered using an RF door finger stock to maintain proper shielding 
-* A honeycomb grid is installed at the bottom of ARX and DRX racks. Cool air enters from the bottom of the rack that helps cooler air reach the boards more effectively. 
-
+* Ensure that all small gaps around the door are covered using an RF door finger stock to maintain proper shielding.
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/Rf%20Door%20Finger.jpeg?raw=true" width="400">
 </p>
 <p align="center"><em>Figure: RF door finger at LWA-SV.</em></p>
+ 
+* A honeycomb grid is installed at the bottom of ARX and DRX racks. Cool air enters from the bottom of the rack that helps cooler air reach the boards more effectively. 
+
+<p align="center">
+  <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/honeycomb.jpeg?raw=true" width="400">
+</p>
+<p align="center"><em>Figure: Honey comb filter at the bottom of ARX's rack at LWA-SV.</em></p>
 
 
 
