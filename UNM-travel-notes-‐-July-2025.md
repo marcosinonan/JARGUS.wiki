@@ -30,7 +30,7 @@
 
 
 ## Data Recording
-* For radio-astronomy The system requires 6 servers, each equipped with 2 GPUs, for real-time processing:
+* For radio-astronomy The system requires 7 servers, each equipped with 2 GPUs, for real-time processing:
 
 https://www.mitaccomputing.com/Barebones_TN83B8251_B8251T83E8HR-2T-N-EDA_EN~description
 
