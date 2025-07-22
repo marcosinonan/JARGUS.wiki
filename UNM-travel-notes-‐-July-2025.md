@@ -1,5 +1,7 @@
 # **Summary of visit UNM – July 2025**
 
+This document summarizes the visit to UNM on July 10–11, with Marcos Inoñan (UTD), Brayan Estalla (JRO), Joaquin Verastegui, Greg Taylor, and Jayce Dowell.
+
 
 ## Site, Antennas, FEEs, Analog Path and Shelters
 
