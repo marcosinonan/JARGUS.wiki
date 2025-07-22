@@ -14,7 +14,6 @@
 <p align="center"><em>Figure: Entrance panel divided in 2.</em></p>
 
 * Ensure that all small gaps around the door are covered using an RF door finger stock to maintain proper shielding 
-* RG316 cables connect the panel to the ARX entrance, all same length. 
 * A honeycomb grid is installed at the bottom of ARX and DRX racks. Cool air enters from the bottom of the rack that helps cooler air reach the boards more effectively. 
 * A redundant ventilation system is in place, including a backup air conditioning pump (Nor for the external temperature but for the temperature of boards when they are working. 
 * A layer of wood is over the top of the shelter acts as an extra insulator 
@@ -23,6 +22,7 @@
 
 ## Analog Receiver (ARX)
 * Greg Taylor recommends using specialized racks that provide 40 dB of isolation to protect ARX boards.
+* RG316 cables connect the panel to the ARX entrance, all same length. 
 
 ## Digital Processor
 * Beamforming is performed over a 20 MHz bandwidth (radioastronomy), while the radar/radio is at 1 MHz.
