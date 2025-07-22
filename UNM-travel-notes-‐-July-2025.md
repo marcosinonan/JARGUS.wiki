@@ -8,12 +8,12 @@ This document summarizes the visit to UNM on July 10–11 2025. Participants: Ma
 * Antenna spacing of 3 meters is not recommended; a minimum distance of 5 meters is advised by Greg Taylor. Mutual coupling effects at closer distances are difficult to quantify and may degrade performance.
 * Each antenna is installed over a 3-meter square mesh ground screen.
 * A single LMR-200 cable connects the FEE output directly to the panel. No additional connectors are required.
-* In areas prone to lightning strikes (like Huancayo), it is recommended to divide the shelter panel into multiple isolated sections. This helps prevent damage across the entire antenna array. In the event of a lightning strike, reflected powerful signals travel through a shared ground path and potentially destroy all connected antennas and FEEs. By isolating ground panel into smaller groups, only the affected group is damaged, reducing the impact.
+* In areas prone to lightning strikes (like Huancayo), it is recommended to divide the shelter panel into multiple isolated sub-panels. This helps prevent damage across the entire antenna array. In the event of a lightning strike, reflected powerful signals travel through a shared ground path and potentially destroy all connected antennas and FEEs. By isolating ground panel into smaller groups, only the affected group is damaged.
 
 <p align="center">
   <img src="https://github.com/marcosinonan/JARGUS/blob/main/pictures/LWA-SV-entrance-panel.jpeg?raw=true" alt="Description of the image" width="400">
 </p>
-<p align="center"><em>Figure: Entrance panel divided in 2 at LWA-SV.</em></p>
+<p align="center"><em>Figure: Entrance panel divided in 2 sub panels at LWA-SV.</em></p>
 
 * Ensure that all small gaps around the door are covered using an RF door finger stock to maintain proper shielding.
 <p align="center">
