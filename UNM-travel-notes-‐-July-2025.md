@@ -27,6 +27,7 @@
 
 
 ## Digital Processor
+* Power supply Mean Well RCP-3K1UI-12 (RCP-1UI chassis, plus three RCP-1000-12 modules.)
 * Beamforming is performed over a 20 MHz bandwidth (radioastronomy), while the radar/radio is at 1 MHz.
 * According Jayce Dowell, beam switching time between positions is approximately 20 ms (GPU servers).
 
